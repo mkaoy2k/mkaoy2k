@@ -13,16 +13,16 @@ I'm a retired engineer in Cupertino building free tools for the public. My recen
 
 ## How I use Grok every day
 
-I run a team of about nine Grok Bots that work together like a family office:
+As of Today, I run a team of about nine Grok Bots that work together like a family office:
 
-- a daily chief that writes my 8 AM brief and sends urgent email alerts,
-- a bills and errands bot,
-- a correspondence bot that drafts replies for my approval,
-- an investment-thesis tracker,
-- a coding bot,
-- privacy bots that file data-broker opt-outs,
-- a bot that reviews usage to save credits.
-- a bot the audits my web sites.
+- A daily chief that writes my 8 AM brief and sends urgent email alerts,
+- A bills and errands bot,
+- A correspondence bot that drafts replies for my approval,
+- An investment-thesis tracker,
+- A coding bot,
+- Two privacy bots that file data-broker opt-outs,
+- A bot that reviews usage to save credits.
+- A bot the audits my web sites.
 
 ## What I'd do with the program
 
@@ -31,4 +31,4 @@ Expanding fTrees as a free public platform for multiple families, bring Grok-pow
 ## Links
 
 - X: [@mkao2022](https://x.com/mkao2022)
-- GitHub: [fTrees](https://github.com/mkaoy2k/fTrees) · [subs](https://github.com/mkaoy2k/subs) · [Kids-Lets-Play-Python](https://github.com/mkaoy2k/Kids-Lets-Play-Python) · [Python](https://github.com/mkaoy2k/Python)
+- GitHub: [fTrees](https://github.com/mkaoy2k/fTrees) · [Kids-Lets-Play-Python](https://github.com/mkaoy2k/Kids-Lets-Play-Python) · [Python](https://github.com/mkaoy2k/Python)
