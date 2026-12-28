@@ -1,6 +1,6 @@
 ## About my work
 
-I'm a retired engineer in Cupertino building free tools for the public. My recent work includes the followings while Grok Bot does a lot of the heavy lifting.
+I'm a die-hard Open Source Software Engineer, building free tools for the good of public. My recent work includes the followings while Grok Bot does a lot of the heavy lifting.
 
 - [**fTrees**](https://github.com/mkaoy2k/fTrees): a self-hosted family-trees platform. It has three parts: a Streamlit app where family members view and manage the tree, and FamilyTreesOps, a Flask newsletter website where each family shares stories and events and subscribers get updates by email. It runs on backend PostgreSQL DataBase and the front-end webpages supports localization, offering now up to 11 languages, including Traditional Chinese and English. Grok Build agents recently write features on separate branches and open pull requests, and I review and merge them. The real production web services to run my family tree are accessible on the Internet:
   1. The first service, named "[**FamilyTrees**](https://www.ftrees.app)", is a web-based platform designed for registered family members and administrators. It enables them to view their family data, while enabling administrators to manage the information of family members.
